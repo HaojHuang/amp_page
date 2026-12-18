@@ -150,6 +150,13 @@ a{ color:inherit; }
 .affil{ font-size:.86rem; color:var(--muted); font-family:var(--ff-mono); letter-spacing:.01em; }
 .affil sup{ color:var(--cold); }
 
+.venue{
+  margin:1.25rem auto 0; display:inline-flex; align-items:center;
+  padding:.36rem .9rem; border-radius:999px;
+  font-family:var(--ff-mono); font-size:.8rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--cold-ink); background:var(--cold-soft); border:1px solid rgba(44,54,219,.22);
+}
+
 .links{ margin-top:1.6rem; display:flex; flex-wrap:wrap; justify-content:center; gap:.65rem; }
 .btn{
   display:inline-flex; align-items:center; gap:.55rem;
@@ -463,6 +470,8 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--cold); outline-of
     <span class="authors"><a href="https://haojhuang.github.io/" target="_blank" rel="noopener">Haojie Huang</a><sup>1,∗</sup>, <a href="https://evenjohnyz.github.io/" target="_blank" rel="noopener">Zhang Ye</a><sup>1</sup>, <a href="https://lfzhao.com/" target="_blank" rel="noopener">Linfeng Zhao</a><sup>2</sup>, <a href="https://bocehu.github.io/" target="_blank" rel="noopener">Boce Hu</a><sup>1</sup>, <a href="https://mingxi-jia.github.io/" target="_blank" rel="noopener">Mingxi Jia</a><sup>3</sup>, <a href="https://scholar.google.com/citations?user=UZSbtlsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yu Qi</a><sup>1</sup>, <a href="https://scholar.google.com/citations?user=It8RcRIAAAAJ&amp;hl=en" target="_blank" rel="noopener">Ahmed Agha</a><sup>1</sup>, <a href="https://www.dianwang.io/" target="_blank" rel="noopener">Dian Wang</a><sup>2</sup>, <a href="https://www2.ccs.neu.edu/research/helpinghands/" target="_blank" rel="noopener">Robert Platt</a><sup>1,†</sup>, <a href="https://www2.ccs.neu.edu/research/helpinghands/" target="_blank" rel="noopener">Robin Walters</a><sup>1,†</sup></span>
     <span class="affil"><sup>1</sup>Northeastern University &nbsp;·&nbsp; <sup>2</sup>Stanford University &nbsp;·&nbsp; <sup>3</sup>Brown University &nbsp;·&nbsp; <sup>∗</sup>Corresponding author &nbsp;·&nbsp; <sup>†</sup>Equal advising</span>
   </div>
+
+  <p class="venue rise d4">ICLR 2027</p>
 
   <!-- EDIT: link targets -->
   <div class="links rise d5">
@@ -931,17 +940,16 @@ a:focus-visible, button:focus-visible{ outline:2px solid var(--cold); outline-of
       <h2>Citation</h2>
     </div>
 
-    <!-- EDIT: fill in real BibTeX -->
     <div class="cite-card reveal">
       <div class="cite-head">
         <span class="lbl">BibTeX</span>
         <button class="copy-btn" id="copyBtn" type="button">Copy</button>
       </div>
-<pre id="bibtex">@article<span class="k">{</span>huang2026action,
+<pre id="bibtex">@inproceedings<span class="k">{</span>huang2027action,
   title=<span class="k">{</span>Action Map Policy: Learning 3D Closed-loop Manipulation via Pixel Classification<span class="k">}</span>,
   author=<span class="k">{</span>Huang, Haojie and Ye, Zhang and Zhao, Linfeng and Hu, Boce and Jia, Mingxi and Qi, Yu and Agha, Ahmed and Wang, Dian and Platt, Robert and Walters, Robin<span class="k">}</span>,
-  journal=<span class="k">{</span>arXiv preprint<span class="k">}</span>,
-  year=<span class="k">{</span>2026<span class="k">}</span>
+  booktitle=<span class="k">{</span>International Conference on Learning Representations (ICLR)<span class="k">}</span>,
+  year=<span class="k">{</span>2027<span class="k">}</span>
 <span class="k">}</span></pre>
     </div>
   </div>
